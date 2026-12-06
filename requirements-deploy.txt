@@ -1,0 +1,9 @@
+monai-deploy-app-sdk==3.5.0
+holoscan-cu12==3.10.0
+holoscan-cli==3.10.0
+# SDK 3.5.0 still imports pkg_resources.
+setuptools>=59.5.0,<81
+scikit-image==0.25.2
+monai==1.5.1
+-r lab2/baseline/requirements.txt
+-r lab2/modified/requirements.txt
