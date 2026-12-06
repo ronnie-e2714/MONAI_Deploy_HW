@@ -6,7 +6,7 @@
 | --- | --- |
 | Lab 1 | Simple Imaging App 基準版與修改版。修改版調整中值濾波並新增 Clip Operator。 |
 | Lab 2 | MedNIST 基準版與四個 Operator 的修改版，輸出分類、信心分數與人工複核旗標。 |
-| Lab 3 | 打包三個 MAP 映像、讀取 manifest、執行 Runner，並比較本機和容器輸出。 |
+| [Lab 3](lab3/) | 打包三個 MAP 映像、讀取 manifest、執行 Runner，並比較本機和容器輸出。 |
 
 ## 準備環境
 
@@ -29,7 +29,7 @@ Lab 2 和 MedNIST MAP 使用 [MONAI 官方教學提供的資料包](https://mona
 
 ## 執行驗證
 
-先執行本機測試，再打包及執行 MAP。執行記錄和比對結果會寫到 `evidence/`。
+先執行本機測試，再打包及執行 MAP。MAP 的打包與執行流程位於 [lab3/run_maps.sh](lab3/run_maps.sh)，由以下的 `map1` 和 `map2` 指令呼叫。執行記錄和比對結果會寫到 `evidence/`。
 
 ```bash
 bash scripts/run_labs.sh preflight
